@@ -1,0 +1,197 @@
+{
+  "corpus": {
+    "source": "Arabic Wikipedia, CC BY-SA",
+    "pair": "revision of 2024-06-01 vs current",
+    "articles": 18
+  },
+  "revision_pairs": {
+    "tokens_compared": 43200,
+    "raw_diff_changed_tokens": 15378,
+    "raw_diff_hunks": 541,
+    "diffar_real_edit_tokens": 15342,
+    "spelling_only_token_pairs": 18,
+    "spelling_share_of_raw_changes": 0.0023
+  },
+  "spelling_spread_in_current_revisions": {
+    "distinct_folded_words": 77322,
+    "words_with_more_than_one_spelling": 3755,
+    "share_of_vocabulary": 0.0486,
+    "token_instances": 269012,
+    "token_instances_affected": 49156,
+    "share_of_tokens": 0.1827,
+    "token_instances_in_minority_spelling": 8756,
+    "share_of_tokens_in_minority_spelling": 0.0325
+  },
+  "timing": {
+    "300_tokens": 0.002,
+    "600_tokens": 0.005,
+    "1200_tokens": 0.03,
+    "2400_tokens": 0.127
+  },
+  "token_cap_per_revision": 1200,
+  "per_pair": [
+    {
+      "title": "قبرص",
+      "old_revid": 66515504,
+      "new_revid": 78604774,
+      "raw_changed_tokens": 914,
+      "raw_hunks": 56,
+      "diffar_real_tokens": 914,
+      "diffar_spelling_only_pairs": 0
+    },
+    {
+      "title": "علم الحاسوب",
+      "old_revid": 66902995,
+      "new_revid": 77443352,
+      "raw_changed_tokens": 1464,
+      "raw_hunks": 73,
+      "diffar_real_tokens": 1464,
+      "diffar_spelling_only_pairs": 0
+    },
+    {
+      "title": "اللغة العربية",
+      "old_revid": 66891527,
+      "new_revid": 78746718,
+      "raw_changed_tokens": 1594,
+      "raw_hunks": 11,
+      "diffar_real_tokens": 1594,
+      "diffar_spelling_only_pairs": 0
+    },
+    {
+      "title": "دمشق",
+      "old_revid": 66993361,
+      "new_revid": 78670281,
+      "raw_changed_tokens": 1226,
+      "raw_hunks": 59,
+      "diffar_real_tokens": 1224,
+      "diffar_spelling_only_pairs": 1
+    },
+    {
+      "title": "الرياضيات",
+      "old_revid": 66745649,
+      "new_revid": 78697554,
+      "raw_changed_tokens": 208,
+      "raw_hunks": 15,
+      "diffar_real_tokens": 204,
+      "diffar_spelling_only_pairs": 2
+    },
+    {
+      "title": "الذكاء الاصطناعي",
+      "old_revid": 66993794,
+      "new_revid": 78679217,
+      "raw_changed_tokens": 1678,
+      "raw_hunks": 98,
+      "diffar_real_tokens": 1666,
+      "diffar_spelling_only_pairs": 6
+    },
+    {
+      "title": "إسطنبول",
+      "old_revid": 66731488,
+      "new_revid": 78754323,
+      "raw_changed_tokens": 856,
+      "raw_hunks": 38,
+      "diffar_real_tokens": 854,
+      "diffar_spelling_only_pairs": 1
+    },
+    {
+      "title": "الفيزياء",
+      "old_revid": 66947322,
+      "new_revid": 78303657,
+      "raw_changed_tokens": 460,
+      "raw_hunks": 20,
+      "diffar_real_tokens": 452,
+      "diffar_spelling_only_pairs": 4
+    },
+    {
+      "title": "الشعر العربي",
+      "old_revid": 66564907,
+      "new_revid": 78696067,
+      "raw_changed_tokens": 128,
+      "raw_hunks": 4,
+      "diffar_real_tokens": 128,
+      "diffar_spelling_only_pairs": 0
+    },
+    {
+      "title": "البحر الأبيض المتوسط",
+      "old_revid": 66658932,
+      "new_revid": 78672243,
+      "raw_changed_tokens": 24,
+      "raw_hunks": 11,
+      "diffar_real_tokens": 22,
+      "diffar_spelling_only_pairs": 1
+    },
+    {
+      "title": "جامعة",
+      "old_revid": 65752117,
+      "new_revid": 78676447,
+      "raw_changed_tokens": 2046,
+      "raw_hunks": 16,
+      "diffar_real_tokens": 2046,
+      "diffar_spelling_only_pairs": 0
+    },
+    {
+      "title": "الخط العربي",
+      "old_revid": 66973331,
+      "new_revid": 78684012,
+      "raw_changed_tokens": 164,
+      "raw_hunks": 18,
+      "diffar_real_tokens": 164,
+      "diffar_spelling_only_pairs": 0
+    },
+    {
+      "title": "علم الفلك",
+      "old_revid": 66939976,
+      "new_revid": 78666924,
+      "raw_changed_tokens": 866,
+      "raw_hunks": 7,
+      "diffar_real_tokens": 866,
+      "diffar_spelling_only_pairs": 0
+    },
+    {
+      "title": "الاقتصاد",
+      "old_revid": 65485964,
+      "new_revid": 78668579,
+      "raw_changed_tokens": 218,
+      "raw_hunks": 19,
+      "diffar_real_tokens": 218,
+      "diffar_spelling_only_pairs": 0
+    },
+    {
+      "title": "الموسيقى",
+      "old_revid": 67025300,
+      "new_revid": 78476168,
+      "raw_changed_tokens": 66,
+      "raw_hunks": 8,
+      "diffar_real_tokens": 66,
+      "diffar_spelling_only_pairs": 0
+    },
+    {
+      "title": "القاهرة",
+      "old_revid": 67013123,
+      "new_revid": 78666252,
+      "raw_changed_tokens": 1216,
+      "raw_hunks": 61,
+      "diffar_real_tokens": 1212,
+      "diffar_spelling_only_pairs": 2
+    },
+    {
+      "title": "الأندلس",
+      "old_revid": 67004247,
+      "new_revid": 78686154,
+      "raw_changed_tokens": 0,
+      "raw_hunks": 0,
+      "diffar_real_tokens": 0,
+      "diffar_spelling_only_pairs": 0
+    },
+    {
+      "title": "الطب",
+      "old_revid": 66608451,
+      "new_revid": 78694919,
+      "raw_changed_tokens": 2250,
+      "raw_hunks": 27,
+      "diffar_real_tokens": 2248,
+      "diffar_spelling_only_pairs": 1
+    }
+  ],
+  "tests": "17 tests: python3 -m unittest -q test_diffar"
+}
